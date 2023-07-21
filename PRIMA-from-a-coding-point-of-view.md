@@ -9,13 +9,17 @@ This article will elaborate on the following points.
 Related reading: 
 
 1. Something I wrote when I started to work on PRIMA:
+
 https://fortran-lang.discourse.group/t/fortran-an-ideal-language-for-writing-templates-of-numerical-algorithms/2054
 
 2. Coding as a way of documenting human knowledge:
+
 https://everythingfunctional.wordpress.com/2021/01/19/communicating-with-whom/
 
 3. Writing slow Go code:
+
 https://fortran-lang.discourse.group/t/writing-slower-go-programs-bitfield-consulting/5733
 
 4. Good code is like a love letter to the next developer who will maintain it.
+
 https://addyosmani.com/blog/good-code/
